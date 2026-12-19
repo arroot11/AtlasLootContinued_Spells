@@ -1,0 +1,10 @@
+## Author: Arroot
+## Interface: 16000, 16001, 120100
+## Title: AtlasLoot Continued |cFF0099FF[Spells]|r
+## Notes: Boss ability panel for AtlasLoot Continued on Forever.
+## Version: 0.2.0
+## Dependencies: AtlasLootContinued
+
+Config.lua
+Data.lua
+Spells.lua
